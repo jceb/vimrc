@@ -17,7 +17,7 @@ unpatch:
 # Fetches changes from remote
 [group("_jj")]
 jj-fetch:
-    jj git fetch
+    jj git fetch --all-remotes
     jj rebase --onto "trunk()"
 
 # Install, update and clean nvim plugins
