@@ -108,6 +108,7 @@ local oppositeMotion = {
   ["gk"] = "gj",
   ["gM"] = "gm",
   ["gm"] = "gM",
+  ["gt"] = "gT",
   ["j"] = "k",
   ["k"] = "j",
   ["N"] = "n",
