@@ -20,6 +20,16 @@ return {
     -- dynamic_views = { {
     --   revset = "@",
     -- } },
+    browse = {
+      hubs = {
+        gitlab = {
+          "gitlab.infra-services.de",
+        },
+        forgejo = {
+          "forge.41ppl.com",
+        },
+      },
+    },
     log_revisions = 10,
   },
   init = function()
