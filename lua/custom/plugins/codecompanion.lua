@@ -23,7 +23,9 @@ return {
     -- overview: https://ai.google.dev/gemini-api/docs/models
     -- see ../../../lazy/codecompanion.nvim/lua/codecompanion/adapters/http/gemini.lua
     local default_adapter = "gemini"
-    local default_model = "gemini-4-neon"
+    -- local default_model = "gemini-4-neon"
+    local default_model = "gemini-4-hydrogen"
+    -- local default_model = "gemini-4-carbon"
     require("codecompanion").setup({
       display = { chat = { window = { pertab = true }, show_settings = true } },
       interactions = {
