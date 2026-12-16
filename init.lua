@@ -539,6 +539,7 @@ require("lazy").setup({
   -- require("custom.plugins.gitsigns"),
   -- require("custom.plugins.which-key"),
   -- require("custom.plugins.nvim-ufo"), -- see also nvim-lspconfig
+  require("custom.plugins.screenkey"),
 
   ----------------------
   -- misc {{{1
