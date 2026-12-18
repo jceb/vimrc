@@ -65,6 +65,7 @@ return {
     { "yoi" },
     { "yok" },
     { "yol" },
+    { "yoL" },
     { "yon" },
     { "yoq" },
     { "yor" },
@@ -179,7 +180,7 @@ return {
       end
       vim.cmd({ cmd = "redrawstatus", bang = true })
     end, { noremap = true })
-    -- vim.keymap.set("n", "yoF", ":setlocal foldcolumn=<C-R>=Toggle_value('foldcolumn', '0', 'auto')<CR><CR>", { noremap = true })
+    vim.keymap.set("n", "yoL", ":setlocal foldcolumn=<C-R>=Toggle_value('foldcolumn', '0', 'auto')<CR><CR>", { noremap = true })
     -- vim.keymap.set("n", "yofh", ":setlocal <C-R>=&winfixheight ? 'nowinfixheight' : 'winfixheight'<CR><CR>", { noremap = true })
     -- vim.keymap.set("n", "yofw", ":setlocal <C-R>=&winfixwidth ? 'nowinfixwidth' : 'winfixwidth'<CR><CR>", { noremap = true })
     -- vim.keymap.set("n", "yofx", ":setlocal <C-R>=&winfixheight ? 'nowinfixheight nowinfixwidth' : 'winfixheight winfixwidth'<CR><CR>", { noremap = true })
