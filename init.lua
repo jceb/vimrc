@@ -515,6 +515,7 @@ require("lazy").setup({
   -- require("custom.plugins.refactoring"),
   require("custom.plugins.treesj"),
   require("custom.plugins.conform"),
+  require("custom.plugins.whisper"),
 
   ----------------------
   -- visuals {{{1
